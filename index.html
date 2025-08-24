@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Detail</title>
+  <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtMbiF2qISjyExdIsC-X2SBh7dEc-PpsKbgg&s">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+  
+</head>
+<body>
+
+  <div class="pt-2 p-md-3 mb-3  rounded text-body-emphasis bg-body-secondary w-100" style=" background-image: linear-gradient(to right, rgba(17, 17, 33, 0.686),rgba(14, 25, 34, 0.846)),url('https://c4.wallpaperflare.com/wallpaper/135/692/935/astronaut-space-black-background-artwork-hd-wallpaper-thumb.jpg'); width: 100vh"><div class="col-lg-9"> <h1 class="display-5 fst-italic" style="font-weight: 600; text-transform:uppercase; letter-spacing: 7px;">Search About  Movies...</h1> <p class="lead my-3 mb-3">This website will help u find about your Favourite movie ... Here u will get brief detail about,movie ranking,movie rating,release year,name of actor/actress.</p></div></div>
+<hr>
+
+  <div class="input-group mb-3 ms-4"style="display: flex;width:50%">
+  <input type="text" class="form-control" placeholder="Movie Name" aria-label="Movie Name" aria-describedby="basic-addon2">
+  <span class="input-group-text" id="basic-addon2"style="cursor:pointer;">Search</span>
+</div>
+
+<div class="all_card">
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Purple_flower_(4764445139).jpg" alt="image not available " height="180px" width="300px" style="background-position: center;border-radius: 20px;">
+    <h5 style="text-align: center;font-family:cursive; font-size: 1.2rem;">Title</h5>
+    <ul>
+      <li class="year"></li>
+      <li class="rank"></li>
+      <li class="actors"></li>
+    </ul>
+  </div>
+  
+</div>
+
+<div class="not">
+  <img src="https://katedietkova.github.io/filmoteka-project/no-movies-found.698a8eb9.jpg" height="200px" width="200px">
+</div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

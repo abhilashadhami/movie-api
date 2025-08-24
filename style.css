@@ -1,0 +1,54 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-image: linear-gradient(to right, rgba(17, 17, 33, 0.686),rgba(14, 25, 34, 0.846)),url('https://c4.wallpaperflare.com/wallpaper/135/692/935/astronaut-space-black-background-artwork-hd-wallpaper-thumb.jpg');
+   height: fit-content;
+   width: 100%;
+   background-position: top; 
+}
+.movie{
+  display: flex;
+  height: fit-content;
+  width: 97%;
+  justify-content: right;
+}
+.search{
+  height: 40px;
+  width: 40px;
+}
+.search:hover{
+  transform: scale(1.1);
+}
+input{
+  text-transform: capitalize;
+  font-weight: 700;
+  outline: none;
+}
+.all_card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.card{
+  background-color: rgba(161, 214, 238, 0.396);
+  height: fit-content;
+  width: 300px;
+  margin-top: 30px;
+  border-radius: 20px;
+  transition: all 0.4s ease-in 0.1s;
+}
+.card:hover{
+  transform: scale(1.14);
+  border-width: 2px;
+  border-color: rgba(89, 82, 149, 0.454);
+  background-color: rgba(20, 66, 158, 0.687);
+}
+.not{
+  display: flex;
+  justify-content: center;
+  opacity:0;
+  
+}
